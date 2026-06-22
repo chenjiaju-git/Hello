@@ -6,6 +6,5 @@ public class Main {
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.printf("Hello!");
         System.out.printf("已测试合并功能");
-        System.out.printf("测试commit功能1");
     }
 }
